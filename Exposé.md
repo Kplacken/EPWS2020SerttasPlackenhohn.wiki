@@ -12,7 +12,8 @@ Betreut durch: Uwe Müsse
 
 ### Problemraum:
 Stress im Alltag? Wer kennt’s nicht. Mit unserer App werden wir euren Alltag erleichtern und euch zum Entspannen bringen. 
-` Laut einer großangelegten Umfrage der Techniker Krankasse leiden in Deutschland mehr als drei Viertel der Erwachsenenbevölkerung zumindest gelegentlich unter Stress - ein knappes Viertel sogar häufig.` (https://de.statista.com/themen/236/stress/#:~:text=Laut%20einer%20gro%C3%9Fangelegten%20Umfrage%20der,betroffen%20zu%20sein%20als%20M%C3%A4nner.) 
+` Laut einer großangelegten Umfrage der Techniker Krankasse leiden in Deutschland mehr als drei Viertel der Erwachsenenbevölkerung zumindest gelegentlich unter Stress - ein knappes Viertel sogar häufig.` 
+###### _(https://de.statista.com/themen/236/stress/#:~:text=Laut%20einer%20gro%C3%9Fangelegten%20Umfrage%20der,betroffen%20zu%20sein%20als%20M%C3%A4nner.) _
 
 ### Vorgehensweise:
 Mit der Anmeldung in unserer App wählt der Benutzer eine der 4 Kategorien (Schüler, Student, Angestellter, Anderweitig) aus. Dadurch öffnet sich eine personalisierte Ansicht, in dem der Benutzer seine Arbeits-, Uni- und Schulzeiten angeben kann. Durch die Angaben der Zeiten kann der Benutzer 3x täglich, z.B. Morgens, Mittags, Abends benachrichtigt werden. Der Nutzer soll erinnert werden, ausreichend Wasser zu trinken und zwischendurch eine kleine Pause einzulegen und eine Atemübung zu machen. Auf Wunsch kann der Nutzer auch weitere Entspannungsmethoden wie Musik hören, Hörbücher oder andere Entspannungsübungen auswählen.
