@@ -1,10 +1,11 @@
-Eda Nur Serttas
-> Matrikelnummer: 11131544
-> Mail: eda_nur.serttas@smail.th-koeln.de
+Eda Nur Serttas,
+Matrikelnummer: 11131544,
+Mail: eda_nur.serttas@smail.th-koeln.de
 
-Kimberly Maria Plackenhohn
-Matrikelnummer: 11133350
+Kimberly Maria Plackenhohn,
+Matrikelnummer: 11133350,
 Mail: kimberly_maria.plackenhohn@smail.th-koeln.de
+
 Betreut durch: Uwe Müsse
 
 ## Titel: Stress im Alltag
@@ -20,6 +21,6 @@ Mit jeweils einer Frage die täglich morgens und abends von dem Nutzer beantwort
 Des Weiteren stellt die App dem Nutzer einen Chat/eine Hotline zur Verfügung, an die sich der Benutzer wenden kann, wenn er seelische Unterstützung braucht und sich an jemanden (fremdes) wenden möchte. Hinter dem Chat/ der Hotline arbeitet ein geschultes Personal, die feststellen können, ob der Benutzer z.B. in Gefahr (Suizidgefährdet, häusliche Gewalt, etc.) ist, unter Mobbing oder Depressionen leidet. Das geschulte Personal berät unsere Nutzer und schlägt ihnen verschiedene Anlaufmöglichkeiten vor (Therapie, Polizei, etc.).
 
 
-Alternative Überlegung: 
+#### Alternative Überlegung: 
 Für diejenigen, die ein Gespräch mit einem unseres Personals hatten und einen Therapeuten für längere Zeit benötigen, werden Therapeuten bereitgestellt. Diese stellen sich mit einem Vorstellvideo vor, damit die Benutzer einen Eindruck von den verschiedenen Therapeuten bekommen.
 Man kann nach Ort, nächstmöglichem Termin, sowie Geschlecht des Therapeuten filtern.
