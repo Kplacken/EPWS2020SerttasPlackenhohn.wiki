@@ -1,5 +1,5 @@
 ### Stakeholder
-* Nutzer (Schüler, Student, Angestellter, etc.)
+* Nutzer/ natürliche Person (Schüler, Student, Angestellter, etc.)
 * geschultes Personal/ Supporting Team 
 * Therapeuten
 
