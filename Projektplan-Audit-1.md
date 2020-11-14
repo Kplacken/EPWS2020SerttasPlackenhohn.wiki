@@ -3,3 +3,5 @@
 ## Artefakte:
 * Exposé (überarbeitet)
 * Konkurrenzanalyse
+* Domänenmodell
+* Stakeholder
