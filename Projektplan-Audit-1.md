@@ -4,7 +4,7 @@
 * Exposé (überarbeitet)
 * Alleinstellungsmerkmal
 * Konkurrenzanalyse
-* Domänenmodell
+* Problemraum/Domänenmodell
 * Stakeholder
 * Anwendungslogik
 * Use-Case
