@@ -5,6 +5,8 @@
 * Alleinstellungsmerkmal
 * Konkurrenzanalyse
 * Problemraum/Domänenmodell
+* Zielhierarchie
 * Stakeholder
 * Anwendungslogik
 * Use-Case
+* Spezifikation des ersten technischen/ architekturellen PoC
