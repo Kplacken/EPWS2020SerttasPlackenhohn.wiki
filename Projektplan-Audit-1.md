@@ -2,6 +2,9 @@
 
 ## Artefakte:
 * Exposé (überarbeitet)
+* Alleinstellungsmerkmal
 * Konkurrenzanalyse
 * Domänenmodell
 * Stakeholder
+* Anwendungslogik
+* Use-Case
