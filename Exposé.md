@@ -15,6 +15,13 @@ Stress im Alltag? Wer kennt’s nicht. Mit unserer App werden wir euren Alltag e
 ` Laut einer großangelegten Umfrage der Techniker Krankasse leiden in Deutschland mehr als drei Viertel der Erwachsenenbevölkerung zumindest gelegentlich unter Stress - ein knappes Viertel sogar häufig.`
 ###### Quelle: https://de.statista.com/themen/236/stress/#:~:text=Laut%20einer%20gro%C3%9Fangelegten%20Umfrage%20der,betroffen%20zu%20sein%20als%20M%C3%A4nner.
 
+
+Wie man schon anhand der Quelle sieht, gibt es zu viele Menschen die an Stress leiden. Stress kann verschiedene Ursachen haben. Dieser kann z.B. durch die Familie verursacht werden, aber auch durch seinen Beruf, Schule oder das Studium. Auch durch verschiedene Krankheiten, kann es dazu kommen, dass ein Mensch unter Stress leidet. 
+Stress wirkt sich negativ auf den Körper aus und kann sogar gesundheitliche Auswirkungen haben. Stress kann zu Krankheiten eine zusätzliche Belastung sein. 
+Stress kann nicht nur gesundheitliche Auswirkungen haben, Stress kann auch zur Erschöpfung führen. Laut der Quelle https://www.laif900balance.de/symptome/chronischer-stress/, sind erhöhter Puls, Verspannungen, Kopf- und Rückenschmerzen, innere Unruhe, Konzentrationsstörungen und gesteigerte Reizbarkeit typische Stresssymptome. 
+
+Mit Hilfe unseres Systems soll all dies reduziert werden.
+
 ### Vorgehensweise:
 Die App soll den Nutzern helfen Stress abzubauen und damit umzugehen. Bei Problemen könnt ihr euch Anonym an unser geschultes Personal wenden und es wird zusammen nach einer Lösung gesucht. 
 
