@@ -18,7 +18,7 @@ Stress im Alltag? Wer kennt’s nicht. Mit unserer App werden wir euren Alltag e
 
 Wie man schon anhand der Quelle sieht, gibt es zu viele Menschen die an Stress leiden. Stress kann verschiedene Ursachen haben. Dieser kann z.B. durch die Familie verursacht werden, aber auch durch seinen Beruf, Schule oder das Studium. Auch durch verschiedene Krankheiten, kann es dazu kommen, dass ein Mensch unter Stress leidet. 
 Stress wirkt sich negativ auf den Körper aus und kann sogar gesundheitliche Auswirkungen haben. Außerdem kann Stress zu Krankheiten eine zusätzliche Belastung sein. 
-Stress kann nicht nur gesundheitliche Auswirkungen haben, nämlich auch zur Erschöpfung führen. Laut der Quelle https://www.laif900balance.de/symptome/chronischer-stress/, sind erhöhter Puls, Verspannungen, Kopf- und Rückenschmerzen, innere Unruhe, Konzentrationsstörungen und gesteigerte Reizbarkeit typische Stresssymptome. 
+Stress kann nicht nur gesundheitliche Auswirkungen haben, sondern auch zur Erschöpfung führen. Laut der Quelle https://www.laif900balance.de/symptome/chronischer-stress/, sind erhöhter Puls, Verspannungen, Kopf- und Rückenschmerzen, innere Unruhe, Konzentrationsstörungen und gesteigerte Reizbarkeit typische Stresssymptome. 
 
 Mit Hilfe unseres Systems soll all dies reduziert werden.
 
