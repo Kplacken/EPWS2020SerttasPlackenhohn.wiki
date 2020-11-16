@@ -16,6 +16,8 @@ Stress im Alltag? Wer kennt’s nicht. Mit unserer App werden wir euren Alltag e
 ###### Quelle: https://de.statista.com/themen/236/stress/#:~:text=Laut%20einer%20gro%C3%9Fangelegten%20Umfrage%20der,betroffen%20zu%20sein%20als%20M%C3%A4nner.
 
 ### Vorgehensweise:
+Die App soll den Nutzern helfen Stress abzubauen und damit umzugehen. Bei Problemen wird zusammen nach einer Lösung gesucht. 
+
 Mit der Anmeldung in unserer App wählt der Benutzer eine der 4 Kategorien (Schüler, Student, Angestellter, Anderweitig) aus. Dadurch öffnet sich eine personalisierte Ansicht, in dem der Benutzer seine Arbeits-, Uni- und Schulzeiten angeben kann. Durch die Angaben der Zeiten kann der Benutzer 3x täglich, z.B. Morgens, Mittags, Abends benachrichtigt werden. Der Nutzer soll erinnert werden, ausreichend Wasser zu trinken und zwischendurch eine kleine Pause einzulegen und eine Atemübung zu machen. Auf Wunsch kann der Nutzer auch weitere Entspannungsmethoden wie Musik hören, Hörbücher oder andere Entspannungsübungen auswählen.
 Bei einer Erinnerung soll der Nutzer die Möglichkeit haben, die Erinnerung abzulehnen, anzunehmen oder später daran erinnert zu werden. 
 Mit jeweils einer Frage die täglich morgens und abends von dem Nutzer beantwortet wird, können wir schauen, wie es dem Benutzer tagsüber geht. Am Ende des Monats wird eine Auswertung gemacht, damit wir den Plan des Nutzers neu anpassen können (Übungen öfter/weniger). Außerdem soll der Benutzer am Ende des Monats an einer Umfrage mit ca. 10-20 Fragen teilnehmen. Diese Fragen sind dafür da, den Nutzer einzuschätzen und ihn als z.B. gefährdeten Nutzer einzustufen. 
