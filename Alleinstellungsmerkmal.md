@@ -30,5 +30,5 @@ Die Übungen, Musik und Hörbücher sind sortiert. Wenn man mal weniger Zeit hat
 
 ## (Chat)
 
-Falls man nicht direkt Hilfe von einem geschultem Personal möchte, gibt für die verschiedenen Stresskategorien jeweils einen Chat, auf den die Benutzer anonym zugreifen können.
+Falls man nicht direkt Hilfe von einem geschultem Personal möchte, gibt es für die verschiedenen Stresskategorien jeweils einen Chat, auf den die Benutzer anonym zugreifen können.
 Dieser ist dafür vorgesehen, sich mit anderen Benutzern auszutauschen. Sprich, falls ein Benutzer unter Familienstress leidet, kann er auf den Chat davon zugreifen und sich evtl. von anderen Usern Tipps holen, wie diese den Stress in den Griff bekommen haben.
