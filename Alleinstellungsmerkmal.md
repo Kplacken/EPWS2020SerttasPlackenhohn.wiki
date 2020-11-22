@@ -28,7 +28,7 @@ Sodass dem Nutzer seine Lieblingsübungen, Musik und Hörbücher nicht verloren 
 
 Die Übungen, Musik und Hörbücher sind sortiert. Wenn man mal weniger Zeit hat, macht man ganz einfach eine Übung, die einen in wenigen Minuten zum entspannen bringt. 
 
-## (Chat
+## (Chat)
 
 Falls man nicht direkt Hilfe von einem geschultem Personal möchte, gibt für die verschiedenen Stresskategorien jeweils einen Chat, auf den die Benutzer anonym zugreifen können.
-Dieser ist dafür vorgesehen, sich mit anderen Benutzern auszutauschen. Sprich, falls ein Benutzer unter Familienstress leidet, kann er auf den Chat davon zugreifen und sich evtl. von anderen Usern Tipps holen, wie diese den Stress in den Griff bekommen haben.)
+Dieser ist dafür vorgesehen, sich mit anderen Benutzern auszutauschen. Sprich, falls ein Benutzer unter Familienstress leidet, kann er auf den Chat davon zugreifen und sich evtl. von anderen Usern Tipps holen, wie diese den Stress in den Griff bekommen haben.
