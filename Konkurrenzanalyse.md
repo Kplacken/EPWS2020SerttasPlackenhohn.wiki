@@ -1,4 +1,4 @@
-## Meditopia
+# Meditopia
 https://meditopia.com/de/
 https://apps.apple.com/de/app/meditopia-meditation-deutsch/id1190294015
 
@@ -47,8 +47,7 @@ Du kannst über 250 Meditationssitzungen in erstklassiger Audioqualität hören,
 * 7,99€ pro Monat
 * 58,99€ pro Jahr
 
-
-## Headspace: Meditation & Schlaf
+# Headspace: Meditation & Schlaf
 https://www.headspace.com/de
 https://apps.apple.com/de/app/headspace-meditation-schlaf/id493145008
 
@@ -75,7 +74,7 @@ https://apps.apple.com/de/app/headspace-meditation-schlaf/id493145008
 * 12,99€ pro Monat
 * 57,99€ pro Jahr
 
-* Wasser Trinkwecker
+# Wasser Trinkwecker
 https://play.google.com/store/apps/details?id=com.northpark.drinkwater&hl=de&gl=US
 
 Trinkst du genug Wasser? Vergisst du ständig etwas zu trinken? Diese App erinnert dich daran, täglich Wasser zu trinken und zeichnet zudem dein Trinkverhalten auf.
@@ -92,7 +91,7 @@ Hast du ein Glas Wasser ausgetrunken, musst du in der App nur ein Glas mit der e
 * Graphiken & Protokolle zu den aufgezeichneten Daten
 * Tipps für ein gesundes Trinkverhalen
 
-## 7Mind Meditation & Achtsamkeit
+# 7Mind Meditation & Achtsamkeit
 https://www.7mind.de/
 https://apps.apple.com/de/app/7mind-meditation-achtsamkeit/id943347681
 
