@@ -1,5 +1,6 @@
 # Meditopia
 https://meditopia.com/de/
+
 https://apps.apple.com/de/app/meditopia-meditation-deutsch/id1190294015
 
 Eine Meditations-App die deine Seele berührt…
@@ -49,6 +50,7 @@ Du kannst über 250 Meditationssitzungen in erstklassiger Audioqualität hören,
 
 # Headspace: Meditation & Schlaf
 https://www.headspace.com/de
+
 https://apps.apple.com/de/app/headspace-meditation-schlaf/id493145008
 
 ### Inhalte
@@ -93,6 +95,7 @@ Hast du ein Glas Wasser ausgetrunken, musst du in der App nur ein Glas mit der e
 
 # 7Mind Meditation & Achtsamkeit
 https://www.7mind.de/
+
 https://apps.apple.com/de/app/7mind-meditation-achtsamkeit/id943347681
 
 7Mind ist Deutschlands beliebteste Meditations-App und der einfachste Weg, um Meditation und Achtsamkeit zu lernen! Besser schlafen, Stress abbauen, Entspannung finden, die Konzentration erhöhen - Unsere Achtsamkeitsübungen sind wissenschaftlich fundiert und helfen dir, im hektischen Alltag entspannter und glücklicher zu leben. Lerne, dein Gedankenkarussell anzuhalten und einen gesunden Umgang mit Stress, Sorgen und innerer Unruhe.
