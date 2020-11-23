@@ -20,3 +20,5 @@
 
 ## Therapeut
 * Hilft dem Benutzer
+
+![20201122_215018](https://user-images.githubusercontent.com/56268580/99959474-600b7600-2d8b-11eb-9e6d-70bd8ec0384a.jpg)
