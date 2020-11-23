@@ -3,6 +3,10 @@
 Ein Alleinstellungsmerkmal unseres System ist, dass wir Anti-Stress und Trinkwecker App in einem entwickeln.
 Somit kann der Nutzer mit verschiedenen Übungen, Musik und Hörbüchern entspannen und zur Ruhe kommen und ebenfalls wird der Benutzer daran erinnert genug zu trinken, da man dies oft im Stress vergisst und dies sehr wichtig ist.
 
+## Stressmessung
+
+Durch die Umfragen, können wir 
+
 ## Erinnerung
 
 Der Benutzer wird 3x täglich daran erinnert Pausen zu machen und sich zu entspannen. Vorgesehen sind dafür die Zeiten Morgens, Mittags und Abends. Durch die Angabe der Arbeits- und Pausenzeiten werden die Benachrichtigungen in den Zeiten kommen, wo man am Besten Zeit hat. Möchte man doch nicht entspannen, kann die Benachrichtigung abgelehnt werden. Und falls man gerade doch keine Zeit hat, kann man zu einem späteren Zeitpunkt erinnert werden, sich zu entspannen. Falls man die Zeiten lieber selber festlegen möchte ist auch dies möglich. Gib einfach täglich an, wann und wie oft du erinnert werden möchtest.
